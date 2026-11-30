@@ -53,3 +53,4 @@ Das Seminar findet Dienstag von 9:30 bis 11:00 Uhr in Raum D 1 320 statt.
 ## Sondertermine
 - Beim ersten Seminartermin werden die angebotenen Themen kurz vorgestellt und anschließend verteilt. Seien Sie daher bei diesem Termin bitte unbedingt anwesend.
 - Der Termin in der zweiten Semesterwoche entfällt, um allen Vortragend Zeit zur Vorbereitung zu geben.
+- 07.01.2027: Vor Beginn des Vortrags werden wir die Veranstaltungskritik durchführen. Bitte seien Sie zu diesem Termin alle anwesend.
