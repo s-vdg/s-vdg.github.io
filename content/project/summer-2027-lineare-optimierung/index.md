@@ -3,6 +3,8 @@ title: "Summer 2027: Lineare Optimierung"
 date: 2026-12-04T09:27:39.037Z
 draft: false
 featured: false
+tags:
+  - teaching_future
 image:
   filename: sketch.png
   focal_point: Smart
